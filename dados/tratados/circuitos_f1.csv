@@ -1,0 +1,79 @@
+circuit_id,nome,cidade,pais,lat,lon,n_gps,primeiro_ano,ultimo_ano,decada,decada_txt,ativo
+monza,Autodromo Nazionale di Monza,Monza,Italy,45.6156,9.28111,76,1950,2026,1950,1950s,True
+monaco,Circuit de Monaco,Monte Carlo,Monaco,43.7347,7.42056,72,1950,2026,1950,1950s,True
+silverstone,Silverstone Circuit,Silverstone,UK,52.0786,-1.01694,61,1950,2026,1950,1950s,True
+spa,Circuit de Spa-Francorchamps,Spa,Belgium,50.4372,5.97139,59,1950,2026,1950,1950s,True
+villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,45.5,-73.5228,45,1978,2026,1970,1970s,True
+interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,-23.7036,-46.6997,43,1973,2026,1970,1970s,True
+nurburgring,Nürburgring,Nürburg,Germany,50.3356,6.9475,41,1951,2020,1950,1950s,False
+hungaroring,Hungaroring,Budapest,Hungary,47.5789,19.2486,41,1986,2026,1980,1980s,True
+red_bull_ring,Red Bull Ring,Spielberg,Austria,47.2197,14.7647,40,1970,2026,1970,1970s,True
+hockenheimring,Hockenheimring,Hockenheim,Germany,49.3278,8.56583,37,1970,2019,1970,1970s,False
+suzuka,Suzuka Circuit,Suzuka,Japan,34.8431,136.541,36,1987,2026,1980,1980s,True
+zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,52.3888,4.54092,36,1952,2026,1950,1950s,True
+catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,41.57,2.26111,36,1991,2026,1990,1990s,True
+imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,44.3439,11.7167,32,1980,2025,1980,1980s,False
+albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,-37.8497,144.968,29,1996,2026,1990,1990s,True
+rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,19.4042,-99.0907,26,1963,2026,1960,1960s,True
+bahrain,Bahrain International Circuit,Sakhir,Bahrain,26.0325,50.5106,22,2004,2025,2000,2000s,False
+kyalami,Kyalami,Midrand,South Africa,-25.9894,28.0767,20,1967,1993,1960,1960s,False
+watkins_glen,Watkins Glen,New York State,USA,42.3369,-76.9272,20,1961,1980,1960,1960s,False
+sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2.76083,101.738,20,1999,2026,1990,1990s,True
+galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,-34.6943,-58.4593,20,1953,1998,1950,1950s,False
+shanghai,Shanghai International Circuit,Shanghai,China,31.3389,121.22,19,2004,2026,2000,2000s,True
+indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,39.795,-86.2347,19,1950,2007,1950,1950s,False
+magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,46.8642,3.16361,18,1991,2008,1990,1990s,False
+ricard,Circuit Paul Ricard,Le Castellet,France,43.2506,5.79167,18,1971,2022,1970,1970s,False
+yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,24.4672,54.6031,17,2009,2025,2000,2000s,True
+marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,1.2914,103.864,17,2008,2026,2000,2000s,True
+brands_hatch,Brands Hatch,Kent,UK,51.3569,0.263056,14,1964,1986,1960,1960s,False
+americas,Circuit of the Americas,Austin,USA,30.1328,-97.6411,14,2012,2026,2010,2010s,True
+estoril,Autódromo do Estoril,Estoril,Portugal,38.7506,-9.39417,13,1984,1996,1980,1980s,False
+adelaide,Adelaide Street Circuit,Adelaide,Australia,-34.9272,138.617,11,1985,1995,1980,1980s,False
+reims,Reims-Gueux,Reims,France,49.2542,3.93083,11,1950,1966,1950,1950s,False
+zolder,Zolder,Heusden-Zolder,Belgium,50.9894,5.25694,10,1973,1984,1970,1970s,False
+jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,-22.9756,-43.395,10,1978,1989,1970,1970s,False
+baku,Baku City Circuit,Baku,Azerbaijan,40.3725,49.8533,10,2016,2026,2010,2010s,True
+jarama,Jarama,Madrid,Spain,40.6171,-3.58558,9,1968,1981,1960,1960s,False
+istanbul,Istanbul Park,Istanbul,Turkey,40.9517,29.405,9,2005,2021,2000,2000s,False
+long_beach,Long Beach,California,USA,33.7651,-118.189,8,1976,1983,1970,1970s,False
+mosport,Mosport International Raceway,Ontario,Canada,44.0481,-78.6756,8,1967,1977,1960,1960s,False
+sochi,Sochi Autodrom,Sochi,Russia,43.4057,39.9578,8,2014,2021,2010,2010s,False
+jerez,Circuito de Jerez,Jerez de la Frontera,Spain,36.7083,-6.03417,7,1986,1997,1980,1980s,False
+detroit,Detroit Street Circuit,Detroit,USA,42.3298,-83.0401,7,1982,1988,1980,1980s,False
+anderstorp,Scandinavian Raceway,Anderstorp,Sweden,57.2653,13.6042,6,1973,1978,1970,1970s,False
+dijon,Dijon-Prenois,Dijon,France,47.3625,4.89913,6,1974,1984,1970,1970s,False
+aintree,Aintree,Liverpool,UK,53.4769,-2.94056,5,1955,1962,1950,1950s,False
+bremgarten,Circuit Bremgarten,Bern,Switzerland,46.9589,7.40194,5,1950,1954,1950,1950s,False
+essarts,Rouen-Les-Essarts,Rouen,France,49.3306,1.00458,5,1952,1968,1950,1950s,False
+miami,Miami International Autodrome,Miami,USA,25.9581,-80.2389,5,2022,2026,2020,2020s,True
+valencia,Valencia Street Circuit,Valencia,Spain,39.4589,-0.331667,5,2008,2012,2000,2000s,False
+jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,21.6319,39.1044,5,2021,2025,2020,2020s,False
+losail,Lusail International Circuit,Lusail,Qatar,25.49,51.4542,5,2021,2026,2020,2020s,True
+fuji,Fuji Speedway,Oyama,Japan,35.3717,138.927,4,1976,2008,1970,1970s,False
+charade,Charade Circuit,Clermont-Ferrand,France,45.7472,3.03889,4,1965,1972,1960,1960s,False
+yeongam,Korean International Circuit,Yeongam County,Korea,34.7333,126.417,4,2010,2013,2010,2010s,False
+vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,36.1147,-115.173,4,2023,2026,2020,2020s,True
+montjuic,Montjuïc,Barcelona,Spain,41.3664,2.15167,4,1969,1975,1960,1960s,False
+george,Prince George Circuit,Eastern Cape Province,South Africa,-33.0486,27.8736,3,1962,1965,1960,1960s,False
+buddh,Buddh International Circuit,Uttar Pradesh,India,28.3487,77.5331,3,2011,2013,2010,2010s,False
+phoenix,Phoenix street circuit,Phoenix,USA,33.4479,-112.075,3,1989,1991,1980,1980s,False
+pedralbes,Circuit de Pedralbes,Barcelona,Spain,41.3903,2.11667,2,1951,1954,1950,1950s,False
+boavista,Circuito da Boavista,Oporto,Portugal,41.1705,-8.67325,2,1958,1960,1950,1950s,False
+okayama,Okayama International Circuit,Okayama,Japan,34.915,134.221,2,1994,1995,1990,1990s,False
+portimao,Autódromo Internacional do Algarve,Portimão,Portugal,37.227,-8.6267,2,2020,2021,2020,2020s,False
+las_vegas,Las Vegas Street Circuit,Nevada,USA,36.1162,-115.174,2,1981,1982,1980,1980s,False
+tremblant,Circuit Mont-Tremblant,Quebec,Canada,46.1877,-74.6099,2,1968,1970,1960,1960s,False
+nivelles,Nivelles-Baulers,Brussels,Belgium,50.6211,4.32694,2,1972,1974,1970,1970s,False
+avus,AVUS,Berlin,Germany,52.4806,13.2514,1,1959,1959,1950,1950s,False
+ain-diab,Ain Diab,Casablanca,Morocco,33.5786,-7.6875,1,1958,1958,1950,1950s,False
+donington,Donington Park,Castle Donington,UK,52.8306,-1.37528,1,1993,1993,1990,1990s,False
+dallas,Fair Park,Dallas,USA,32.7774,-96.7587,1,1984,1984,1980,1980s,False
+monsanto,Monsanto Park Circuit,Lisbon,Portugal,38.7197,-9.20306,1,1959,1959,1950,1950s,False
+madring,Madring,Madrid,Spain,40.46528,-3.61528,1,2026,2026,2020,2020s,True
+lemans,Le Mans,Le Mans,France,47.95,0.224231,1,1967,1967,1960,1960s,False
+pescara,Pescara Circuit,Pescara,Italy,42.475,14.1508,1,1957,1957,1950,1950s,False
+sebring,Sebring International Raceway,Florida,USA,27.4547,-81.3483,1,1959,1959,1950,1950s,False
+riverside,Riverside International Raceway,California,USA,33.937,-117.273,1,1960,1960,1960,1960s,False
+mugello,Autodromo Internazionale del Mugello,Mugello,Italy,43.9975,11.3719,1,2020,2020,2020,2020s,False
+zeltweg,Zeltweg,Styria,Austria,47.2039,14.7478,1,1964,1964,1960,1960s,False
