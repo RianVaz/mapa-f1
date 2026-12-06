@@ -1,0 +1,19 @@
+# Banco PostgreSQL + PostGIS local para o projeto (opcional: quem já tem o
+# PostgreSQL/PostGIS instalado pode usar o próprio, ver README).
+#   docker compose up -d      -> sobe o banco na porta 5433
+#   docker compose down       -> desliga (os dados ficam no volume)
+services:
+  postgis:
+    image: postgis/postgis:17-3.5
+    container_name: mapa_f1_postgis
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres     # só para uso local
+      POSTGRES_DB: mapa_f1
+    ports:
+      - "5433:5432"
+    volumes:
+      - dados_postgis:/var/lib/postgresql/data
+
+volumes:
+  dados_postgis:
