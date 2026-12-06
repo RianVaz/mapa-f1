@@ -1,0 +1,1131 @@
+{
+ "resumo": [
+  {
+   "data_corte": "2026-12-06",
+   "data_coleta": "2026-12-06",
+   "circuitos": 78,
+   "gps": 1172,
+   "paises": 34,
+   "temporadas": 77,
+   "circuitos_ativos": 23,
+   "n_gps_min": 1,
+   "n_gps_max": 76,
+   "n_gps_media": 15,
+   "n_gps_mediana": 8.0
+  }
+ ],
+ "europa": [
+  {
+   "circuitos_europa": 40,
+   "circuitos_total": 78,
+   "gps_europa": 695,
+   "gps_total": 1172,
+   "pct_gps_europa": 59.3
+  }
+ ],
+ "por_decada": [
+  {
+   "decada": 1950,
+   "circuitos_novos": 19,
+   "na_europa": 15,
+   "fora_europa": 4,
+   "gps_desses_circuitos": 419
+  },
+  {
+   "decada": 1960,
+   "circuitos_novos": 13,
+   "na_europa": 6,
+   "fora_europa": 7,
+   "gps_desses_circuitos": 113
+  },
+  {
+   "decada": 1970,
+   "circuitos_novos": 12,
+   "na_europa": 7,
+   "fora_europa": 5,
+   "gps_desses_circuitos": 229
+  },
+  {
+   "decada": 1980,
+   "circuitos_novos": 10,
+   "na_europa": 4,
+   "fora_europa": 6,
+   "gps_desses_circuitos": 153
+  },
+  {
+   "decada": 1990,
+   "circuitos_novos": 6,
+   "na_europa": 3,
+   "fora_europa": 3,
+   "gps_desses_circuitos": 106
+  },
+  {
+   "decada": 2000,
+   "circuitos_novos": 6,
+   "na_europa": 1,
+   "fora_europa": 5,
+   "gps_desses_circuitos": 90
+  },
+  {
+   "decada": 2010,
+   "circuitos_novos": 5,
+   "na_europa": 1,
+   "fora_europa": 4,
+   "gps_desses_circuitos": 39
+  },
+  {
+   "decada": 2020,
+   "circuitos_novos": 7,
+   "na_europa": 3,
+   "fora_europa": 4,
+   "gps_desses_circuitos": 23
+  }
+ ],
+ "gps_por_decada": [
+  {
+   "decada": 1950,
+   "gps": 84,
+   "gps_europa": 66,
+   "pct_europa": 78.6
+  },
+  {
+   "decada": 1960,
+   "gps": 100,
+   "gps_europa": 72,
+   "pct_europa": 72
+  },
+  {
+   "decada": 1970,
+   "gps": 144,
+   "gps_europa": 94,
+   "pct_europa": 65.3
+  },
+  {
+   "decada": 1980,
+   "gps": 156,
+   "gps_europa": 102,
+   "pct_europa": 65.4
+  },
+  {
+   "decada": 1990,
+   "gps": 162,
+   "gps_europa": 108,
+   "pct_europa": 66.7
+  },
+  {
+   "decada": 2000,
+   "gps": 174,
+   "gps_europa": 97,
+   "pct_europa": 55.7
+  },
+  {
+   "decada": 2010,
+   "gps": 198,
+   "gps_europa": 85,
+   "pct_europa": 42.9
+  },
+  {
+   "decada": 2020,
+   "gps": 154,
+   "gps_europa": 71,
+   "pct_europa": 46.1
+  }
+ ],
+ "top10": [
+  {
+   "nome": "Autodromo Nazionale di Monza",
+   "cidade": "Monza",
+   "pais_pt": "Itália",
+   "n_gps": 76,
+   "primeiro_ano": 1950,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Circuit de Monaco",
+   "cidade": "Monte Carlo",
+   "pais_pt": "Mônaco",
+   "n_gps": 72,
+   "primeiro_ano": 1950,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Silverstone Circuit",
+   "cidade": "Silverstone",
+   "pais_pt": "Reino Unido",
+   "n_gps": 61,
+   "primeiro_ano": 1950,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Circuit de Spa-Francorchamps",
+   "cidade": "Spa",
+   "pais_pt": "Bélgica",
+   "n_gps": 59,
+   "primeiro_ano": 1950,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Circuit Gilles Villeneuve",
+   "cidade": "Montreal",
+   "pais_pt": "Canadá",
+   "n_gps": 45,
+   "primeiro_ano": 1978,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Autódromo José Carlos Pace",
+   "cidade": "São Paulo",
+   "pais_pt": "Brasil",
+   "n_gps": 43,
+   "primeiro_ano": 1973,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Nürburgring",
+   "cidade": "Nürburg",
+   "pais_pt": "Alemanha",
+   "n_gps": 41,
+   "primeiro_ano": 1951,
+   "ultimo_ano": 2020
+  },
+  {
+   "nome": "Hungaroring",
+   "cidade": "Budapest",
+   "pais_pt": "Hungria",
+   "n_gps": 41,
+   "primeiro_ano": 1986,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Red Bull Ring",
+   "cidade": "Spielberg",
+   "pais_pt": "Áustria",
+   "n_gps": 40,
+   "primeiro_ano": 1970,
+   "ultimo_ano": 2026
+  },
+  {
+   "nome": "Hockenheimring",
+   "cidade": "Hockenheim",
+   "pais_pt": "Alemanha",
+   "n_gps": 37,
+   "primeiro_ano": 1970,
+   "ultimo_ano": 2019
+  }
+ ],
+ "novos_desde_2000": [
+  {
+   "nome": "Bahrain International Circuit",
+   "cidade": "Sakhir",
+   "pais_pt": "Bahrein",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2004,
+   "n_gps": 22,
+   "europa": false
+  },
+  {
+   "nome": "Shanghai International Circuit",
+   "cidade": "Shanghai",
+   "pais_pt": "China",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2004,
+   "n_gps": 19,
+   "europa": false
+  },
+  {
+   "nome": "Istanbul Park",
+   "cidade": "Istanbul",
+   "pais_pt": "Turquia",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2005,
+   "n_gps": 9,
+   "europa": false
+  },
+  {
+   "nome": "Marina Bay Street Circuit",
+   "cidade": "Marina Bay",
+   "pais_pt": "Singapura",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2008,
+   "n_gps": 17,
+   "europa": false
+  },
+  {
+   "nome": "Valencia Street Circuit",
+   "cidade": "Valencia",
+   "pais_pt": "Espanha",
+   "continente_pt": "Europa",
+   "primeiro_ano": 2008,
+   "n_gps": 5,
+   "europa": true
+  },
+  {
+   "nome": "Yas Marina Circuit",
+   "cidade": "Abu Dhabi",
+   "pais_pt": "Emirados Árabes Unidos",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2009,
+   "n_gps": 18,
+   "europa": false
+  },
+  {
+   "nome": "Korean International Circuit",
+   "cidade": "Yeongam County",
+   "pais_pt": "Coreia do Sul",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2010,
+   "n_gps": 4,
+   "europa": false
+  },
+  {
+   "nome": "Buddh International Circuit",
+   "cidade": "Uttar Pradesh",
+   "pais_pt": "Índia",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2011,
+   "n_gps": 3,
+   "europa": false
+  },
+  {
+   "nome": "Circuit of the Americas",
+   "cidade": "Austin",
+   "pais_pt": "Estados Unidos",
+   "continente_pt": "América do Norte",
+   "primeiro_ano": 2012,
+   "n_gps": 14,
+   "europa": false
+  },
+  {
+   "nome": "Sochi Autodrom",
+   "cidade": "Sochi",
+   "pais_pt": "Rússia",
+   "continente_pt": "Europa",
+   "primeiro_ano": 2014,
+   "n_gps": 8,
+   "europa": true
+  },
+  {
+   "nome": "Baku City Circuit",
+   "cidade": "Baku",
+   "pais_pt": "Azerbaijão",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2016,
+   "n_gps": 10,
+   "europa": false
+  },
+  {
+   "nome": "Autódromo Internacional do Algarve",
+   "cidade": "Portimão",
+   "pais_pt": "Portugal",
+   "continente_pt": "Europa",
+   "primeiro_ano": 2020,
+   "n_gps": 2,
+   "europa": true
+  },
+  {
+   "nome": "Autodromo Internazionale del Mugello",
+   "cidade": "Mugello",
+   "pais_pt": "Itália",
+   "continente_pt": "Europa",
+   "primeiro_ano": 2020,
+   "n_gps": 1,
+   "europa": true
+  },
+  {
+   "nome": "Jeddah Corniche Circuit",
+   "cidade": "Jeddah",
+   "pais_pt": "Arábia Saudita",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2021,
+   "n_gps": 5,
+   "europa": false
+  },
+  {
+   "nome": "Lusail International Circuit",
+   "cidade": "Lusail",
+   "pais_pt": "Catar",
+   "continente_pt": "Ásia",
+   "primeiro_ano": 2021,
+   "n_gps": 5,
+   "europa": false
+  },
+  {
+   "nome": "Miami International Autodrome",
+   "cidade": "Miami",
+   "pais_pt": "Estados Unidos",
+   "continente_pt": "América do Norte",
+   "primeiro_ano": 2022,
+   "n_gps": 5,
+   "europa": false
+  },
+  {
+   "nome": "Las Vegas Strip Street Circuit",
+   "cidade": "Las Vegas",
+   "pais_pt": "Estados Unidos",
+   "continente_pt": "América do Norte",
+   "primeiro_ano": 2023,
+   "n_gps": 4,
+   "europa": false
+  },
+  {
+   "nome": "Madring",
+   "cidade": "Madrid",
+   "pais_pt": "Espanha",
+   "continente_pt": "Europa",
+   "primeiro_ano": 2026,
+   "n_gps": 1,
+   "europa": true
+  }
+ ],
+ "brasil": [
+  {
+   "nome": "Autódromo José Carlos Pace",
+   "cidade": "São Paulo",
+   "n_gps": 43,
+   "primeiro_ano": 1973,
+   "ultimo_ano": 2026,
+   "ativo": true
+  },
+  {
+   "nome": "Autódromo Internacional Nelson Piquet",
+   "cidade": "Rio de Janeiro",
+   "n_gps": 10,
+   "primeiro_ano": 1978,
+   "ultimo_ano": 1989,
+   "ativo": false
+  }
+ ],
+ "ranking_interlagos": [
+  {
+   "posicao": 6
+  }
+ ],
+ "por_continente": [
+  {
+   "continente_pt": "Europa",
+   "circuitos": 40,
+   "gps": 695,
+   "primeiro_gp": 1950
+  },
+  {
+   "continente_pt": "Ásia",
+   "circuitos": 14,
+   "gps": 174,
+   "primeiro_gp": 1976
+  },
+  {
+   "continente_pt": "América do Norte",
+   "circuitos": 16,
+   "gps": 166,
+   "primeiro_gp": 1950
+  },
+  {
+   "continente_pt": "América do Sul",
+   "circuitos": 3,
+   "gps": 73,
+   "primeiro_gp": 1953
+  },
+  {
+   "continente_pt": "Oceania",
+   "circuitos": 2,
+   "gps": 40,
+   "primeiro_gp": 1985
+  },
+  {
+   "continente_pt": "África",
+   "circuitos": 3,
+   "gps": 24,
+   "primeiro_gp": 1958
+  }
+ ],
+ "por_pais": [
+  {
+   "nome_pt": "Itália",
+   "n_circuitos": 4,
+   "n_gps": 110,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Estados Unidos",
+   "n_circuitos": 12,
+   "n_gps": 85,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Reino Unido",
+   "n_circuitos": 4,
+   "n_gps": 81,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Alemanha",
+   "n_circuitos": 3,
+   "n_gps": 79,
+   "primeiro_ano": 1951
+  },
+  {
+   "nome_pt": "Mônaco",
+   "n_circuitos": 1,
+   "n_gps": 72,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Bélgica",
+   "n_circuitos": 3,
+   "n_gps": 71,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Espanha",
+   "n_circuitos": 7,
+   "n_gps": 64,
+   "primeiro_ano": 1951
+  },
+  {
+   "nome_pt": "França",
+   "n_circuitos": 7,
+   "n_gps": 63,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Canadá",
+   "n_circuitos": 3,
+   "n_gps": 55,
+   "primeiro_ano": 1967
+  },
+  {
+   "nome_pt": "Brasil",
+   "n_circuitos": 2,
+   "n_gps": 53,
+   "primeiro_ano": 1973
+  },
+  {
+   "nome_pt": "Japão",
+   "n_circuitos": 3,
+   "n_gps": 42,
+   "primeiro_ano": 1976
+  },
+  {
+   "nome_pt": "Áustria",
+   "n_circuitos": 2,
+   "n_gps": 41,
+   "primeiro_ano": 1964
+  },
+  {
+   "nome_pt": "Hungria",
+   "n_circuitos": 1,
+   "n_gps": 41,
+   "primeiro_ano": 1986
+  },
+  {
+   "nome_pt": "Austrália",
+   "n_circuitos": 2,
+   "n_gps": 40,
+   "primeiro_ano": 1985
+  },
+  {
+   "nome_pt": "Holanda",
+   "n_circuitos": 1,
+   "n_gps": 36,
+   "primeiro_ano": 1952
+  },
+  {
+   "nome_pt": "México",
+   "n_circuitos": 1,
+   "n_gps": 26,
+   "primeiro_ano": 1963
+  },
+  {
+   "nome_pt": "África do Sul",
+   "n_circuitos": 2,
+   "n_gps": 23,
+   "primeiro_ano": 1962
+  },
+  {
+   "nome_pt": "Bahrein",
+   "n_circuitos": 1,
+   "n_gps": 22,
+   "primeiro_ano": 2004
+  },
+  {
+   "nome_pt": "Argentina",
+   "n_circuitos": 1,
+   "n_gps": 20,
+   "primeiro_ano": 1953
+  },
+  {
+   "nome_pt": "Malásia",
+   "n_circuitos": 1,
+   "n_gps": 20,
+   "primeiro_ano": 1999
+  },
+  {
+   "nome_pt": "China",
+   "n_circuitos": 1,
+   "n_gps": 19,
+   "primeiro_ano": 2004
+  },
+  {
+   "nome_pt": "Emirados Árabes Unidos",
+   "n_circuitos": 1,
+   "n_gps": 18,
+   "primeiro_ano": 2009
+  },
+  {
+   "nome_pt": "Portugal",
+   "n_circuitos": 4,
+   "n_gps": 18,
+   "primeiro_ano": 1958
+  },
+  {
+   "nome_pt": "Singapura",
+   "n_circuitos": 1,
+   "n_gps": 17,
+   "primeiro_ano": 2008
+  },
+  {
+   "nome_pt": "Azerbaijão",
+   "n_circuitos": 1,
+   "n_gps": 10,
+   "primeiro_ano": 2016
+  },
+  {
+   "nome_pt": "Turquia",
+   "n_circuitos": 1,
+   "n_gps": 9,
+   "primeiro_ano": 2005
+  },
+  {
+   "nome_pt": "Rússia",
+   "n_circuitos": 1,
+   "n_gps": 8,
+   "primeiro_ano": 2014
+  },
+  {
+   "nome_pt": "Suécia",
+   "n_circuitos": 1,
+   "n_gps": 6,
+   "primeiro_ano": 1973
+  },
+  {
+   "nome_pt": "Arábia Saudita",
+   "n_circuitos": 1,
+   "n_gps": 5,
+   "primeiro_ano": 2021
+  },
+  {
+   "nome_pt": "Catar",
+   "n_circuitos": 1,
+   "n_gps": 5,
+   "primeiro_ano": 2021
+  },
+  {
+   "nome_pt": "Suíça",
+   "n_circuitos": 1,
+   "n_gps": 5,
+   "primeiro_ano": 1950
+  },
+  {
+   "nome_pt": "Coreia do Sul",
+   "n_circuitos": 1,
+   "n_gps": 4,
+   "primeiro_ano": 2010
+  },
+  {
+   "nome_pt": "Índia",
+   "n_circuitos": 1,
+   "n_gps": 3,
+   "primeiro_ano": 2011
+  },
+  {
+   "nome_pt": "Marrocos",
+   "n_circuitos": 1,
+   "n_gps": 1,
+   "primeiro_ano": 1958
+  }
+ ],
+ "centro_decada": [
+  {
+   "decada": 1950,
+   "n_gps": 84,
+   "lat": 47.81,
+   "lon": -10.88,
+   "km_desde_1950s": 0
+  },
+  {
+   "decada": 1960,
+   "n_gps": 100,
+   "lat": 49.03,
+   "lon": -11.53,
+   "km_desde_1950s": 144
+  },
+  {
+   "decada": 1970,
+   "n_gps": 144,
+   "lat": 43.6,
+   "lon": -10.84,
+   "km_desde_1950s": 468
+  },
+  {
+   "decada": 1980,
+   "n_gps": 156,
+   "lat": 47.36,
+   "lon": -11.82,
+   "km_desde_1950s": 87
+  },
+  {
+   "decada": 1990,
+   "n_gps": 162,
+   "lat": 48.98,
+   "lon": 0.71,
+   "km_desde_1950s": 867
+  },
+  {
+   "decada": 2000,
+   "n_gps": 174,
+   "lat": 52.59,
+   "lon": 19.69,
+   "km_desde_1950s": 2228
+  },
+  {
+   "decada": 2010,
+   "n_gps": 198,
+   "lat": 53.03,
+   "lon": 37.5,
+   "km_desde_1950s": 3419
+  },
+  {
+   "decada": 2020,
+   "n_gps": 154,
+   "lat": 52.11,
+   "lon": 14.6,
+   "km_desde_1950s": 1879
+  }
+ ],
+ "distancia_media_europa": [
+  {
+   "decada": 1950,
+   "km_medio_ate_monza": 2096.0
+  },
+  {
+   "decada": 1960,
+   "km_medio_ate_monza": 4651.0
+  },
+  {
+   "decada": 1970,
+   "km_medio_ate_monza": 4061.0
+  },
+  {
+   "decada": 1980,
+   "km_medio_ate_monza": 6404.0
+  },
+  {
+   "decada": 1990,
+   "km_medio_ate_monza": 6352.0
+  },
+  {
+   "decada": 2000,
+   "km_medio_ate_monza": 5169.0
+  },
+  {
+   "decada": 2010,
+   "km_medio_ate_monza": 5979.0
+  },
+  {
+   "decada": 2020,
+   "km_medio_ate_monza": 4099.0
+  }
+ ],
+ "verificacao_paises": [
+  {
+   "circuit_id": "galvez",
+   "pais_api": "Argentina",
+   "pais_geometria": "Argentina"
+  },
+  {
+   "circuit_id": "adelaide",
+   "pais_api": "Australia",
+   "pais_geometria": "Australia"
+  },
+  {
+   "circuit_id": "albert_park",
+   "pais_api": "Australia",
+   "pais_geometria": "Australia"
+  },
+  {
+   "circuit_id": "red_bull_ring",
+   "pais_api": "Austria",
+   "pais_geometria": "Austria"
+  },
+  {
+   "circuit_id": "zeltweg",
+   "pais_api": "Austria",
+   "pais_geometria": "Austria"
+  },
+  {
+   "circuit_id": "baku",
+   "pais_api": "Azerbaijan",
+   "pais_geometria": "Azerbaijan"
+  },
+  {
+   "circuit_id": "bahrain",
+   "pais_api": "Bahrain",
+   "pais_geometria": "Bahrain"
+  },
+  {
+   "circuit_id": "nivelles",
+   "pais_api": "Belgium",
+   "pais_geometria": "Belgium"
+  },
+  {
+   "circuit_id": "spa",
+   "pais_api": "Belgium",
+   "pais_geometria": "Belgium"
+  },
+  {
+   "circuit_id": "zolder",
+   "pais_api": "Belgium",
+   "pais_geometria": "Belgium"
+  },
+  {
+   "circuit_id": "interlagos",
+   "pais_api": "Brazil",
+   "pais_geometria": "Brazil"
+  },
+  {
+   "circuit_id": "jacarepagua",
+   "pais_api": "Brazil",
+   "pais_geometria": "Brazil"
+  },
+  {
+   "circuit_id": "mosport",
+   "pais_api": "Canada",
+   "pais_geometria": "Canada"
+  },
+  {
+   "circuit_id": "tremblant",
+   "pais_api": "Canada",
+   "pais_geometria": "Canada"
+  },
+  {
+   "circuit_id": "villeneuve",
+   "pais_api": "Canada",
+   "pais_geometria": "Canada"
+  },
+  {
+   "circuit_id": "shanghai",
+   "pais_api": "China",
+   "pais_geometria": "China"
+  },
+  {
+   "circuit_id": "charade",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "dijon",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "essarts",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "lemans",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "magny_cours",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "reims",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "ricard",
+   "pais_api": "France",
+   "pais_geometria": "France"
+  },
+  {
+   "circuit_id": "avus",
+   "pais_api": "Germany",
+   "pais_geometria": "Germany"
+  },
+  {
+   "circuit_id": "hockenheimring",
+   "pais_api": "Germany",
+   "pais_geometria": "Germany"
+  },
+  {
+   "circuit_id": "nurburgring",
+   "pais_api": "Germany",
+   "pais_geometria": "Germany"
+  },
+  {
+   "circuit_id": "hungaroring",
+   "pais_api": "Hungary",
+   "pais_geometria": "Hungary"
+  },
+  {
+   "circuit_id": "buddh",
+   "pais_api": "India",
+   "pais_geometria": "India"
+  },
+  {
+   "circuit_id": "imola",
+   "pais_api": "Italy",
+   "pais_geometria": "Italy"
+  },
+  {
+   "circuit_id": "monza",
+   "pais_api": "Italy",
+   "pais_geometria": "Italy"
+  },
+  {
+   "circuit_id": "mugello",
+   "pais_api": "Italy",
+   "pais_geometria": "Italy"
+  },
+  {
+   "circuit_id": "pescara",
+   "pais_api": "Italy",
+   "pais_geometria": "Italy"
+  },
+  {
+   "circuit_id": "fuji",
+   "pais_api": "Japan",
+   "pais_geometria": "Japan"
+  },
+  {
+   "circuit_id": "okayama",
+   "pais_api": "Japan",
+   "pais_geometria": "Japan"
+  },
+  {
+   "circuit_id": "suzuka",
+   "pais_api": "Japan",
+   "pais_geometria": "Japan"
+  },
+  {
+   "circuit_id": "yeongam",
+   "pais_api": "Korea",
+   "pais_geometria": "South Korea"
+  },
+  {
+   "circuit_id": "sepang",
+   "pais_api": "Malaysia",
+   "pais_geometria": "Malaysia"
+  },
+  {
+   "circuit_id": "rodriguez",
+   "pais_api": "Mexico",
+   "pais_geometria": "Mexico"
+  },
+  {
+   "circuit_id": "monaco",
+   "pais_api": "Monaco",
+   "pais_geometria": "Monaco"
+  },
+  {
+   "circuit_id": "ain-diab",
+   "pais_api": "Morocco",
+   "pais_geometria": "Morocco"
+  },
+  {
+   "circuit_id": "zandvoort",
+   "pais_api": "Netherlands",
+   "pais_geometria": "Netherlands"
+  },
+  {
+   "circuit_id": "boavista",
+   "pais_api": "Portugal",
+   "pais_geometria": "Portugal"
+  },
+  {
+   "circuit_id": "estoril",
+   "pais_api": "Portugal",
+   "pais_geometria": "Portugal"
+  },
+  {
+   "circuit_id": "monsanto",
+   "pais_api": "Portugal",
+   "pais_geometria": "Portugal"
+  },
+  {
+   "circuit_id": "portimao",
+   "pais_api": "Portugal",
+   "pais_geometria": "Portugal"
+  },
+  {
+   "circuit_id": "losail",
+   "pais_api": "Qatar",
+   "pais_geometria": "Qatar"
+  },
+  {
+   "circuit_id": "sochi",
+   "pais_api": "Russia",
+   "pais_geometria": "Russia"
+  },
+  {
+   "circuit_id": "jeddah",
+   "pais_api": "Saudi Arabia",
+   "pais_geometria": "Saudi Arabia"
+  },
+  {
+   "circuit_id": "marina_bay",
+   "pais_api": "Singapore",
+   "pais_geometria": "Singapore"
+  },
+  {
+   "circuit_id": "george",
+   "pais_api": "South Africa",
+   "pais_geometria": "South Africa"
+  },
+  {
+   "circuit_id": "kyalami",
+   "pais_api": "South Africa",
+   "pais_geometria": "South Africa"
+  },
+  {
+   "circuit_id": "catalunya",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "jarama",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "jerez",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "madring",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "montjuic",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "pedralbes",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "valencia",
+   "pais_api": "Spain",
+   "pais_geometria": "Spain"
+  },
+  {
+   "circuit_id": "anderstorp",
+   "pais_api": "Sweden",
+   "pais_geometria": "Sweden"
+  },
+  {
+   "circuit_id": "bremgarten",
+   "pais_api": "Switzerland",
+   "pais_geometria": "Switzerland"
+  },
+  {
+   "circuit_id": "istanbul",
+   "pais_api": "Turkey",
+   "pais_geometria": "Turkey"
+  },
+  {
+   "circuit_id": "yas_marina",
+   "pais_api": "UAE",
+   "pais_geometria": "United Arab Emirates"
+  },
+  {
+   "circuit_id": "aintree",
+   "pais_api": "UK",
+   "pais_geometria": "United Kingdom"
+  },
+  {
+   "circuit_id": "brands_hatch",
+   "pais_api": "UK",
+   "pais_geometria": "United Kingdom"
+  },
+  {
+   "circuit_id": "donington",
+   "pais_api": "UK",
+   "pais_geometria": "United Kingdom"
+  },
+  {
+   "circuit_id": "silverstone",
+   "pais_api": "UK",
+   "pais_geometria": "United Kingdom"
+  },
+  {
+   "circuit_id": "americas",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "dallas",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "detroit",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "indianapolis",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "las_vegas",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "long_beach",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "miami",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "phoenix",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "riverside",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "sebring",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "vegas",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  },
+  {
+   "circuit_id": "watkins_glen",
+   "pais_api": "USA",
+   "pais_geometria": "United States of America"
+  }
+ ]
+}

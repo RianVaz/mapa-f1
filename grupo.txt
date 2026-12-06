@@ -1,0 +1,7 @@
+# Nomes do grupo, um por linha (aparecem nos créditos das duas páginas do PDF).
+# Linhas começando com # são ignoradas. Depois de preencher, rode:
+#   python scripts/gerar_mapa.py && python scripts/gerar_pdf.py
+Rian Vaz Mauricio
+Vitor de Souza Leite
+Gustavo Dias Miranda
+Vitor Gomes Ferreira

@@ -10,6 +10,10 @@ Saídas:
 Uso (a partir da raiz do repositório):
     python scripts/coletar_f1.py              # baixa da API e processa
     python scripts/coletar_f1.py --offline    # só reprocessa os JSON já baixados
+
+Data de corte: só contam as corridas com data <= data de corte. Por padrão, a data de
+corte é a data da coleta gravada nos JSON (assim, reprocessar com --offline dá sempre os
+mesmos números). Para usar outra data: --corte AAAA-MM-DD.
 """
 import json
 import sys
@@ -24,7 +28,6 @@ import requests
 API = "https://api.jolpi.ca/ergast/f1"
 LIMITE = 100                      # máximo de registros por página da API
 PAUSA = 0.5                       # segundos entre requisições (respeita o limite da API)
-DATA_CORTE = date.today().isoformat()  # só conta corridas já realizadas até esta data
 
 BRUTOS = Path("dados/brutos")
 TRATADOS = Path("dados/tratados")
@@ -69,7 +72,15 @@ else:
     print("Modo offline: usando os JSON já baixados")
 
 circuitos = json.loads(arq_circ.read_text(encoding="utf-8"))["dados"]
-corridas = json.loads(arq_corr.read_text(encoding="utf-8"))["dados"]
+json_corr = json.loads(arq_corr.read_text(encoding="utf-8"))
+corridas = json_corr["dados"]
+
+# Data de corte: a data da coleta (padrão) ou a informada com --corte AAAA-MM-DD
+if "--corte" in sys.argv:
+    DATA_CORTE = date.fromisoformat(sys.argv[sys.argv.index("--corte") + 1]).isoformat()
+else:
+    DATA_CORTE = json_corr["meta"]["data_coleta"]
+print(f"Data de corte: {DATA_CORTE}")
 
 # ---------------------------------------------------------------------------
 # 2. Tabelas
